@@ -132,6 +132,7 @@ local servers = {
   cssls = {},
   jsonls = {},
   tailwindcss = {},
+  terraformls = {},
   marksman = {},
   lua_ls = {
     settings = {
