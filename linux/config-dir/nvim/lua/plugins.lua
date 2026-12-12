@@ -194,7 +194,7 @@ require('codecompanion').setup({
             api_key = function()
               return 'hello'
             end,
-            url = 'http://127.0.0.1:7000/v1',
+            url = 'http://127.0.0.1:6000/v1',
             chat_url = '/chat/completions',
             models_endpoint = '/models',
           },

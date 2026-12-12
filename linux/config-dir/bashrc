@@ -231,3 +231,10 @@ __prompt_command() {
     PS1="\[\e[1;34m\]\u\[\e[1;33m\]@\[\e[1;36m\]\h \[\e[1;33m\]\w\[\e[0m\]${git_part} ${status}\n\[\e[1;35m\]\$ \[\e[0m\]"
 }
 PROMPT_COMMAND="history -a; history -n; __prompt_command"
+
+alias resolve_convert="bash $HOME/.dotfiles/linux/bin/resolve-convert.sh"
+
+# >>> grok installer >>>
+export PATH="$HOME/.grok/bin:$PATH"
+[[ -r "$HOME/.grok/completions/bash/grok.bash" ]] && source "$HOME/.grok/completions/bash/grok.bash"
+# <<< grok installer <<<

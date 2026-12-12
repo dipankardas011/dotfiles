@@ -7,8 +7,11 @@
 
 hl.env("LIBVA_DRIVER_NAME", "nvidia")
 hl.env("__GLX_VENDOR_LIBRARY_NAME", "nvidia")
+hl.env("XDG_SESSION_TYPE","wayland")
 hl.env("__GL_VRR_ALLOWED", "1")
 hl.env("__GL_GSYNC_ALLOWED", "1")
+hl.env("GBM_BACKEND","nvidia-drm")
+hl.env("__GLX_VENDOR_LIBRARY_NAME","nvidia")
 hl.env("XCURSOR_SIZE", "24")
 
 ------------------------
@@ -44,9 +47,9 @@ hl.monitor({
     -- transform = 3
 
     bitdepth = 10,
-    cm = "hdredid",
-    sdr_max_luminance = 203,
-    sdr_min_luminance = 0.1
+    -- cm = "hdredid",
+    -- sdr_max_luminance = 203,
+    -- sdr_min_luminance = 0.1
 })
 
 hl.monitor({
@@ -67,8 +70,8 @@ hl.monitor({
 
 hl.config({
     render = {
-        direct_scanout = 1,
-        cm_auto_hdr    = 1,
+        direct_scanout = 0,
+        cm_auto_hdr    = 0,
     },
 })
 
@@ -94,6 +97,12 @@ hl.config({
         disable_hyprland_guiutils_check = true,
         vrr                            = 1,
         force_default_wallpaper        = 0,
+    },
+})
+
+hl.config({
+    cursor = {
+        no_hardware_cursors = true,
     },
 })
 
